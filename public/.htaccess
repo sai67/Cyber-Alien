@@ -1,0 +1,31 @@
+# Page rules for cyberaliens.in on Hostinger. Keep this file: without it every page except the homepage gives 404.
+DirectoryIndex index.html
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://cyberaliens.in/$1 [R=301,L]
+RewriteRule ^\.well-known/ - [L]
+# nothing on this site runs PHP (old WordPress is off)
+RewriteRule ^wp-admin(/|$) - [F,L]
+RewriteRule \.(php[0-9]?|phtml|phar)$ - [F,NC,L]
+RewriteRule (^|/)(error_log|debug\.log)$ - [F,NC,L]
+# old addresses
+RewriteRule ^(why-most-business-websites-fail-and-how-cyberaliens-builds-sites-that-convert|what-your-website-says-about-you-before-you-even-say-a-word|why-custom-wordpress-beats-templates-every-time)/?$ /insights/$1 [R=301,L]
+RewriteRule ^(anchor-video-portfolio|graphic-design-portfolio)/?$ /work [R=302,L]
+RewriteRule ^requirement/?$ /proposal [R=302,L]
+RewriteRule ^(privacy-policy|terms-of-service)/?$ old-pages/$1.html [L]
+RewriteRule ^(why-your-website-isnt-converting-and-how-better-design-can-fix-it|how-a-brand-first-website-can-fuel-your-growth|what-is-responsive-web-design-and-why-its-important-3|cyber-aliens-is-the-best-web-development-company-in-kerala|why-cyber-aliens-is-the-best-[a-z-]+|how-much-does-website-development-cost-in-kerala-and-why|best-ai-tools-to-make-a-website|how-to-create-a-good-looking-ui-for-a-website|what-does-create-a-website-in-5-minutes-actually-mean)/?$ / [R=302,L]
+RewriteRule ^(sitemap_index|post-sitemap|page-sitemap|category-sitemap|author-sitemap)\.xml$ /sitemap.xml [R=301,L]
+# every page is index.html
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^(assets|images|projects|brand|team|wp-content|wp-includes)/ - [R=404,L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.html [L]
+</IfModule>
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

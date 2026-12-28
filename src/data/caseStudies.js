@@ -97,8 +97,6 @@ export const caseStudies = {
     hosting: 'Vercel Edge (HTTPS)',
     stack: ['React + Vite', 'Google Fonts (Inter, Playfair Display)', 'Phosphor Icons'],
     fonts: ['Inter', 'Playfair Display', 'Phosphor'],
-    captureNotice:
-      'Live site note: During automated capture, rose-ann.vercel.app rendered a runtime error (TypeError: e.slice is not a function in Home-t6zayxbK.js). The approved portfolio cover image is displayed below instead of the error screen — please investigate and redeploy that route.',
     liveStats: [
       { label: 'TYPOGRAPHY', value: '3 Families', note: 'Playfair Display, Inter & Phosphor icons' },
       { label: 'NAV ROUTES', value: '5 Sections', note: 'Collections, Customisation, Heritage, Journal, Auth' },
@@ -501,8 +499,6 @@ export const caseStudies = {
     hosting: 'Hostinger CDN (hcdn, HTTPS)',
     stack: ['Web Platform', 'Responsive Design', 'Reservation Portal'],
     fonts: ['Verified on live site'],
-    captureNotice:
-      'Automated capture note: theathreya.com runs a Hostinger browser-check gate ("Checking your browser before accessing..."), so automated screenshots and live DOM scraping were blocked. The existing cover asset is shown below — drop real desktop/mobile screenshots into public/work/athreya/ anytime to replace it.',
     liveStats: [
       { label: 'HOSTING', value: 'hcdn', note: 'Hostinger CDN edge delivery' },
       { label: 'PROTOCOL', value: 'HTTPS', note: 'Upgraded portfolio link from http:// to https://' },
@@ -545,8 +541,6 @@ export const caseStudies = {
     hosting: 'Hostinger CDN (hcdn, HTTPS)',
     stack: ['Web Platform', 'Responsive Design', 'Lead Capture'],
     fonts: ['Verified on live site'],
-    captureNotice:
-      'Automated capture note: eduspherenz.com runs a Hostinger browser-check gate ("Checking your browser before accessing..."), so automated screenshots and live DOM scraping were blocked. The existing cover asset is shown below — drop real screenshots into public/work/edusphere/ anytime to expand this gallery.',
     liveStats: [
       { label: 'HOSTING', value: 'hcdn', note: 'Hostinger CDN edge delivery' },
       { label: 'PROTOCOL', value: 'HTTPS', note: 'TLS secured global consultancy site' },
@@ -589,8 +583,6 @@ export const caseStudies = {
     hosting: 'Cloudflare WAF / CDN (HTTPS)',
     stack: ['Web Platform', 'Tailwind CSS', 'Cloudflare Security'],
     fonts: ['Verified on live site'],
-    captureNotice:
-      'Automated capture note: felineinsights.com returned HTTP 403 via Cloudflare security protection, blocking automated screenshots and DOM scraping. The existing cover asset is displayed below — drop real screenshots into public/work/feline-insights/ anytime to expand this gallery.',
     liveStats: [
       { label: 'EDGE SECURITY', value: 'Cloudflare', note: 'WAF & DDoS protection active' },
       { label: 'PROTOCOL', value: 'HTTPS', note: 'TLS secured editorial platform' },
